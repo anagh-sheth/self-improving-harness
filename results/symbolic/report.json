@@ -1,0 +1,4757 @@
+{
+  "decisions": [
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 2,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 24,
+        "calls_per_solved": 12.0,
+        "model_calls": 24,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.026241,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 5.833333333333333,
+        "model_calls": 35,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.184825,
+        "trials": 12
+      },
+      "key": "17/random/1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 4.0,
+        "model_calls": 32,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.145438,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 5.833333333333333,
+        "model_calls": 35,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.184825,
+        "trials": 12
+      },
+      "key": "17/random/2",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 1,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 44,
+        "calls_per_solved": 6.285714285714286,
+        "model_calls": 44,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.194175,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 4.0,
+        "model_calls": 32,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.145438,
+        "trials": 12
+      },
+      "key": "17/random/3",
+      "parent": "f3cd69e33b66",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "status",
+        "max_edits": 3,
+        "replan_after": 0,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 36,
+        "calls_per_solved": null,
+        "model_calls": 36,
+        "pass_rate": 0.0,
+        "solved": 0,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.03776,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 4.0,
+        "model_calls": 32,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.145438,
+        "trials": 12
+      },
+      "key": "17/random/4",
+      "parent": "f3cd69e33b66",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.157898,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 5.833333333333333,
+        "model_calls": 35,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.184825,
+        "trials": 12
+      },
+      "key": "17/scores/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 45,
+        "calls_per_solved": 22.5,
+        "model_calls": 45,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.151162,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.157898,
+        "trials": 12
+      },
+      "key": "17/scores/2",
+      "model": "symbolic-v1",
+      "parent": "71ef3d080702",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 4.375,
+        "model_calls": 35,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.18445,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.157898,
+        "trials": 12
+      },
+      "key": "17/scores/3",
+      "model": "symbolic-v1",
+      "parent": "71ef3d080702",
+      "promoted": true,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 0,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 5.666666666666667,
+        "model_calls": 34,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.035862,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 4.375,
+        "model_calls": 35,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.18445,
+        "trials": 12
+      },
+      "key": "17/scores/4",
+      "model": "symbolic-v1",
+      "parent": "6dc9788f720c",
+      "promoted": false,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 50,
+        "calls_per_solved": 7.142857142857143,
+        "model_calls": 50,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.727555,
+        "trials": 12
+      },
+      "evidence": [
+        "1a686b8a66b5efbc"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Repeated public failures justify replanning earlier.",
+      "incumbent_dev": {
+        "calls_missing_usage": 35,
+        "calls_per_solved": 5.833333333333333,
+        "model_calls": 35,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.184825,
+        "trials": 12
+      },
+      "key": "17/trace/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.234269,
+        "trials": 12
+      },
+      "evidence": [
+        "62b0e21a5eeeec09"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Passing public cases can help preserve behavior during repairs.",
+      "incumbent_dev": {
+        "calls_missing_usage": 50,
+        "calls_per_solved": 7.142857142857143,
+        "model_calls": 50,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.727555,
+        "trials": 12
+      },
+      "key": "17/trace/2",
+      "model": "symbolic-v1",
+      "parent": "e2bd214db51b",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 44,
+        "calls_per_solved": 6.285714285714286,
+        "model_calls": 44,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.197294,
+        "trials": 12
+      },
+      "evidence": [
+        "b9acdce338d431d0"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.234269,
+        "trials": 12
+      },
+      "key": "17/trace/3",
+      "model": "symbolic-v1",
+      "parent": "177b0df18139",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.190025,
+        "trials": 12
+      },
+      "evidence": [
+        "b9acdce338d431d0"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.714285714285714,
+        "model_calls": 40,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.234269,
+        "trials": 12
+      },
+      "key": "17/trace/4",
+      "model": "symbolic-v1",
+      "parent": "177b0df18139",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 0,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 38,
+        "calls_per_solved": 7.6,
+        "model_calls": 38,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.043769,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/random/1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 2,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 36,
+        "calls_per_solved": 9.0,
+        "model_calls": 36,
+        "pass_rate": 0.3333333333333333,
+        "solved": 4,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.130321,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/random/2",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "status",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 37.0,
+        "model_calls": 37,
+        "pass_rate": 0.08333333333333333,
+        "solved": 1,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.140339,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/random/3",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 2,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 24,
+        "calls_per_solved": 12.0,
+        "model_calls": 24,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.02366,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/random/4",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 39,
+        "calls_per_solved": 7.8,
+        "model_calls": 39,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.157637,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/scores/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 17.0,
+        "model_calls": 34,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.075014,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/scores/2",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 0,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 33,
+        "calls_per_solved": 16.5,
+        "model_calls": 33,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.037617,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/scores/3",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 52,
+        "calls_per_solved": 13.0,
+        "model_calls": 52,
+        "pass_rate": 0.3333333333333333,
+        "solved": 4,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.483587,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/scores/4",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 52,
+        "calls_per_solved": 6.5,
+        "model_calls": 52,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.542266,
+        "trials": 12
+      },
+      "evidence": [
+        "0858c2d43859865d"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Repeated public failures justify replanning earlier.",
+      "incumbent_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 6.8,
+        "model_calls": 34,
+        "pass_rate": 0.4166666666666667,
+        "solved": 5,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.110421,
+        "trials": 12
+      },
+      "key": "31/trace/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 4.444444444444445,
+        "model_calls": 40,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.18876,
+        "trials": 12
+      },
+      "evidence": [
+        "cdd9f38d5fe711b6"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Passing public cases can help preserve behavior during repairs.",
+      "incumbent_dev": {
+        "calls_missing_usage": 52,
+        "calls_per_solved": 6.5,
+        "model_calls": 52,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.542266,
+        "trials": 12
+      },
+      "key": "31/trace/2",
+      "model": "symbolic-v1",
+      "parent": "e2bd214db51b",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 44,
+        "calls_per_solved": 4.888888888888889,
+        "model_calls": 44,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.194376,
+        "trials": 12
+      },
+      "evidence": [
+        "6d84f9dad53ac6e9"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 4.444444444444445,
+        "model_calls": 40,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.18876,
+        "trials": 12
+      },
+      "key": "31/trace/3",
+      "model": "symbolic-v1",
+      "parent": "177b0df18139",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 4.444444444444445,
+        "model_calls": 40,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.19953,
+        "trials": 12
+      },
+      "evidence": [
+        "6d84f9dad53ac6e9"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 4.444444444444445,
+        "model_calls": 40,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.18876,
+        "trials": 12
+      },
+      "key": "31/trace/4",
+      "model": "symbolic-v1",
+      "parent": "177b0df18139",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "status",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 49,
+        "calls_per_solved": 24.5,
+        "model_calls": 49,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.400259,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/random/1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.0,
+        "model_calls": 40,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.166475,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/random/2",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "status",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 38,
+        "calls_per_solved": 19.0,
+        "model_calls": 38,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.126829,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/random/3",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 44,
+        "calls_per_solved": 7.333333333333333,
+        "model_calls": 44,
+        "pass_rate": 0.5,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.180426,
+        "trials": 12
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/random/4",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 40,
+        "calls_per_solved": 5.0,
+        "model_calls": 40,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.215319,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/scores/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 9.25,
+        "model_calls": 37,
+        "pass_rate": 0.3333333333333333,
+        "solved": 4,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.125408,
+        "trials": 12
+      },
+      "evidence": [],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/scores/2",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 0,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 17.0,
+        "model_calls": 34,
+        "pass_rate": 0.16666666666666666,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.034078,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/scores/3",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 3.5555555555555554,
+        "model_calls": 32,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.142752,
+        "trials": 12
+      },
+      "evidence": [],
+      "fallback_reason": "proposal must edit one or two known policy fields",
+      "fingerprint": null,
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/scores/4",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "random_fallback",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 3,
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 54,
+        "calls_per_solved": 7.714285714285714,
+        "model_calls": 54,
+        "pass_rate": 0.5833333333333334,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.533813,
+        "trials": 12
+      },
+      "evidence": [
+        "87c552e91e3a7df4"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Repeated public failures justify replanning earlier.",
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/trace/1",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 3.5555555555555554,
+        "model_calls": 32,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.140894,
+        "trials": 12
+      },
+      "evidence": [
+        "87c552e91e3a7df4"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Passing public cases can help preserve behavior during repairs.",
+      "incumbent_dev": {
+        "calls_missing_usage": 37,
+        "calls_per_solved": 4.625,
+        "model_calls": 37,
+        "pass_rate": 0.6666666666666666,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.144581,
+        "trials": 12
+      },
+      "key": "47/trace/2",
+      "model": "symbolic-v1",
+      "parent": "220e561fecfe",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 34,
+        "calls_per_solved": 3.7777777777777777,
+        "model_calls": 34,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.118972,
+        "trials": 12
+      },
+      "evidence": [
+        "d3addb99764da57e"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Allocate more edit attempts to improve development pass rate.",
+      "incumbent_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 3.5555555555555554,
+        "model_calls": 32,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.140894,
+        "trials": 12
+      },
+      "key": "47/trace/3",
+      "model": "symbolic-v1",
+      "parent": "d4f03469fbdd",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 3.5555555555555554,
+        "model_calls": 32,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.129318,
+        "trials": 12
+      },
+      "evidence": [
+        "d3addb99764da57e"
+      ],
+      "fingerprint": null,
+      "hypothesis": "Reduce the amount of prior context given to the solver.",
+      "incumbent_dev": {
+        "calls_missing_usage": 32,
+        "calls_per_solved": 3.5555555555555554,
+        "model_calls": 32,
+        "pass_rate": 0.75,
+        "solved": 9,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.140894,
+        "trials": 12
+      },
+      "key": "47/trace/4",
+      "model": "symbolic-v1",
+      "parent": "d4f03469fbdd",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": null
+    }
+  ],
+  "frozen_selection": {
+    "17": {
+      "random": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.058947,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": 3.4,
+              "model_calls": 17,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.017714,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "replan_after": 1,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.081081,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "replan_after": 1,
+          "retain_attempts": 1
+        }
+      },
+      "scores": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.058947,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "replan_after": 2,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 18,
+              "calls_per_solved": 3.6,
+              "model_calls": 18,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.018027,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 21,
+              "calls_per_solved": 4.2,
+              "model_calls": 21,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.027732,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "replan_after": 2,
+          "retain_attempts": 1
+        }
+      },
+      "trace": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.058947,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.220856,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.086572,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 3,
+          "replan_after": 1,
+          "retain_attempts": 2
+        }
+      }
+    },
+    "31": {
+      "random": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021133,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "replan_after": 0,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 21,
+              "calls_per_solved": 4.2,
+              "model_calls": 21,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021195,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 2,
+              "replan_after": 1,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.8,
+              "model_calls": 24,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.100547,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "counterexamples",
+          "max_edits": 3,
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "scores": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021133,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 21,
+              "calls_per_solved": 4.2,
+              "model_calls": 21,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021681,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 26,
+              "calls_per_solved": 5.2,
+              "model_calls": 26,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.159064,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "counterexamples",
+          "max_edits": 3,
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "trace": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 4.0,
+              "model_calls": 20,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021133,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.125407,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.101912,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 3,
+          "replan_after": 1,
+          "retain_attempts": 2
+        }
+      }
+    },
+    "47": {
+      "random": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 3.1666666666666665,
+              "model_calls": 19,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021624,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 1,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 24,
+              "calls_per_solved": 4.0,
+              "model_calls": 24,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.082565,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "replan_after": 2,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 22,
+              "calls_per_solved": 4.4,
+              "model_calls": 22,
+              "pass_rate": 0.625,
+              "solved": 5,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.026591,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "counterexamples",
+          "max_edits": 3,
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "scores": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 3.1666666666666665,
+              "model_calls": 19,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021624,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": 2.8333333333333335,
+              "model_calls": 17,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.01744,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 20,
+              "calls_per_solved": 3.3333333333333335,
+              "model_calls": 20,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021838,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 3,
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "trace": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 3.1666666666666665,
+              "model_calls": 19,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.021624,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": 2.8333333333333335,
+              "model_calls": 17,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.01744,
+              "trials": 8
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "replan_after": 2,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": 2.8333333333333335,
+              "model_calls": 17,
+              "pass_rate": 0.75,
+              "solved": 6,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.017498,
+              "trials": 8
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 3,
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      }
+    }
+  },
+  "manifest": {
+    "backend": "symbolic",
+    "base_url": null,
+    "benchmark_sha256": "9f3b696f4ba4c9b9eca0ebf404ff23e2507b90d646a0c7cbf63f7cf1f9c811cb",
+    "budget": 4,
+    "dev_trials": 1,
+    "max_completion_tokens": null,
+    "proposer": "symbolic-v1",
+    "provider_seed_requested": false,
+    "python": "3.10.0",
+    "runtime_sha256": "b07eaccda944ec602eec8dbfff5b606702d85b164c8f6d7d97bf8ab480e9c071",
+    "seeds": [
+      17,
+      31,
+      47
+    ],
+    "solver": "symbolic-v1",
+    "synthetic": false,
+    "task_counts": {
+      "dev": 12,
+      "test": 20,
+      "validation": 8
+    },
+    "test_trials": 2
+  },
+  "optimization_cost": {
+    "random": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 442,
+        "calls_per_solved": 9.404255319148936,
+        "model_calls": 442,
+        "pass_rate": 0.3263888888888889,
+        "solved": 47,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 1.615692,
+        "trials": 144
+      },
+      "candidate_evaluations": 12,
+      "fallbacks": 0,
+      "proposer_calls": 0,
+      "proposer_tokens": 0
+    },
+    "scores": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 455,
+        "calls_per_solved": 7.711864406779661,
+        "model_calls": 455,
+        "pass_rate": 0.4097222222222222,
+        "solved": 59,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 1.800784,
+        "trials": 144
+      },
+      "candidate_evaluations": 12,
+      "fallbacks": 6,
+      "proposer_calls": 12,
+      "proposer_tokens": null
+    },
+    "trace": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 502,
+        "calls_per_solved": 5.175257731958763,
+        "model_calls": 502,
+        "pass_rate": 0.6736111111111112,
+        "solved": 97,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 3.397072,
+        "trials": 144
+      },
+      "candidate_evaluations": 12,
+      "fallbacks": 0,
+      "proposer_calls": 12,
+      "proposer_tokens": null
+    }
+  },
+  "paired_pass_rate": {
+    "trace_minus_baseline": {
+      "delta": 0.21666666666666665,
+      "interval_95": [
+        0.075,
+        0.36666666666666664
+      ],
+      "per_task_delta": {
+        "basis-points": 0.3333333333333333,
+        "clamped-negation": 0.6666666666666666,
+        "clock-age": 0,
+        "daily-limit": 0,
+        "discount-cap": 0,
+        "exclusive-gap": 0.6666666666666666,
+        "inclusive-gap": 0.6666666666666666,
+        "integer-weight": 0,
+        "latency-credit": 0,
+        "lot-count": 0,
+        "midpoint-clamp": 0.6666666666666666,
+        "odd-tick": 0,
+        "penalty-band": 0,
+        "queue-cycle": 0.6666666666666666,
+        "rotate-backward": 0,
+        "saturating-move": 0.8333333333333334,
+        "scale-ceiling": -0.16666666666666666,
+        "scaled-offset": 0,
+        "stride-boundary": 0,
+        "two-sided-spread": 0
+      },
+      "task_clusters": 20
+    },
+    "trace_minus_random": {
+      "delta": 0.10833333333333332,
+      "interval_95": [
+        0.03333333333333333,
+        0.19166666666666665
+      ],
+      "per_task_delta": {
+        "basis-points": 0.16666666666666666,
+        "clamped-negation": 0.3333333333333333,
+        "clock-age": 0,
+        "daily-limit": 0,
+        "discount-cap": 0,
+        "exclusive-gap": 0.3333333333333333,
+        "inclusive-gap": 0.3333333333333333,
+        "integer-weight": 0,
+        "latency-credit": 0,
+        "lot-count": 0,
+        "midpoint-clamp": 0.3333333333333333,
+        "odd-tick": 0,
+        "penalty-band": 0,
+        "queue-cycle": 0.3333333333333333,
+        "rotate-backward": 0,
+        "saturating-move": 0.5,
+        "scale-ceiling": -0.16666666666666666,
+        "scaled-offset": 0,
+        "stride-boundary": 0,
+        "two-sided-spread": 0
+      },
+      "task_clusters": 20
+    },
+    "trace_minus_scores": {
+      "delta": 0.18333333333333332,
+      "interval_95": [
+        0.05833333333333333,
+        0.31666666666666665
+      ],
+      "per_task_delta": {
+        "basis-points": 0.3333333333333333,
+        "clamped-negation": 0.6666666666666666,
+        "clock-age": 0,
+        "daily-limit": 0,
+        "discount-cap": 0,
+        "exclusive-gap": 0.6666666666666666,
+        "inclusive-gap": 0.6666666666666666,
+        "integer-weight": 0,
+        "latency-credit": 0,
+        "lot-count": 0,
+        "midpoint-clamp": 0.6666666666666666,
+        "odd-tick": 0,
+        "penalty-band": 0,
+        "queue-cycle": 0.6666666666666666,
+        "rotate-backward": 0,
+        "saturating-move": 0.16666666666666666,
+        "scale-ceiling": -0.16666666666666666,
+        "scaled-offset": 0,
+        "stride-boundary": 0,
+        "two-sided-spread": 0
+      },
+      "task_clusters": 20
+    }
+  },
+  "recorded_evaluations": {
+    "baseline_dev": {
+      "calls_missing_usage": 106,
+      "calls_per_solved": 5.578947368421052,
+      "model_calls": 106,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.5277777777777778,
+      "solved": 19,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 0.439827,
+      "trials": 36
+    },
+    "search_dev": {
+      "calls_missing_usage": 1399,
+      "calls_per_solved": 6.891625615763547,
+      "model_calls": 1399,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.4699074074074074,
+      "solved": 203,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 6.813548,
+      "trials": 432
+    },
+    "test": {
+      "calls_missing_usage": 963,
+      "calls_per_solved": 4.888324873096447,
+      "model_calls": 963,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.615625,
+      "solved": 197,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 8.068883,
+      "trials": 320
+    },
+    "validation": {
+      "calls_missing_usage": 427,
+      "calls_per_solved": 3.881818181818182,
+      "model_calls": 427,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.6875,
+      "solved": 110,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 1.249424,
+      "trials": 160
+    }
+  },
+  "test": {
+    "baseline": {
+      "calls_missing_usage": 326,
+      "calls_per_solved": 5.52542372881356,
+      "model_calls": 326,
+      "pass_rate": 0.49166666666666664,
+      "solved": 59,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 1.04372,
+      "trials": 120
+    },
+    "random": {
+      "calls_missing_usage": 362,
+      "calls_per_solved": 5.027777777777778,
+      "model_calls": 362,
+      "pass_rate": 0.6,
+      "solved": 72,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 2.972406,
+      "trials": 120
+    },
+    "scores": {
+      "calls_missing_usage": 331,
+      "calls_per_solved": 5.253968253968254,
+      "model_calls": 331,
+      "pass_rate": 0.525,
+      "solved": 63,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 1.117255,
+      "trials": 120
+    },
+    "trace": {
+      "calls_missing_usage": 376,
+      "calls_per_solved": 4.423529411764706,
+      "model_calls": 376,
+      "pass_rate": 0.7083333333333334,
+      "solved": 85,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 4.412946,
+      "trials": 120
+    }
+  },
+  "test_outcomes": {
+    "baseline": [
+      {
+        "passed": true,
+        "seed": 216961207,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 151519206,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22473374,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 6020469,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 16894141,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 175784689,
+        "task": "daily-limit"
+      },
+      {
+        "passed": false,
+        "seed": 35045723,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 214340585,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 180835153,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 115736846,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 160772751,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 82030209,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 74148438,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 158629546,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 229284533,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 251958378,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 76320567,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 232285892,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 108621814,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 24099244,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 136515047,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191771747,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": false,
+        "seed": 253081397,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 96467173,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 20383499,
+        "task": "saturating-move"
+      },
+      {
+        "passed": false,
+        "seed": 121918431,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 138163537,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 161192378,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 100372430,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 177897507,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 194151866,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 215444123,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 268266757,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 77794874,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 174985587,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 192874643,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 71958258,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 1525643,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 252576237,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 127290426,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 175191872,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 31565596,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22843165,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 190467304,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 19264130,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 30192784,
+        "task": "daily-limit"
+      },
+      {
+        "passed": false,
+        "seed": 220653140,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 30947434,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 108801871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 75310871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 17672614,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 97513524,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 83263549,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 45010516,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 113617900,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 172634492,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 188825073,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 70173204,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 160014607,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 107389559,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 128715260,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 119512062,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 133764137,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 235233781,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 152171597,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 189533618,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 229462419,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 82466114,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 185953042,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 191521271,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 168277161,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 186669067,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 163016119,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 119118619,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 170552553,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 96057030,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 12817119,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 1769095,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 101568778,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 151740627,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 216475793,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 77759068,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 152854144,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 52786455,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 169229094,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 102212683,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 54467101,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 106507104,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 152444868,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 216303281,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 123157485,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 73233542,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 207453076,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 4556739,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 132671040,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 120674551,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 266517000,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 94018494,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 102848166,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 112302946,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 20759552,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191236994,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 2898136,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 42691598,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 256757467,
+        "task": "saturating-move"
+      },
+      {
+        "passed": false,
+        "seed": 47018776,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 95199405,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 266983713,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 158548517,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 185619968,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 39873947,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 160665599,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 12906393,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 40623187,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 148025244,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 187513121,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 117579183,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 257297007,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 63722861,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 259392713,
+        "task": "clamped-negation"
+      }
+    ],
+    "random": [
+      {
+        "passed": true,
+        "seed": 216961207,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 151519206,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22473374,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 6020469,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 16894141,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 175784689,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 35045723,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 214340585,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 180835153,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 115736846,
+        "task": "latency-credit"
+      },
+      {
+        "passed": true,
+        "seed": 160772751,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 82030209,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 74148438,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 158629546,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 229284533,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 251958378,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 76320567,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 232285892,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 108621814,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 24099244,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 136515047,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191771747,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": false,
+        "seed": 253081397,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 96467173,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 20383499,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 121918431,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 138163537,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 161192378,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 100372430,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 177897507,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 194151866,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 215444123,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 268266757,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 77794874,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 174985587,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 192874643,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 71958258,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 1525643,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 252576237,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 127290426,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 175191872,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 31565596,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22843165,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 190467304,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 19264130,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 30192784,
+        "task": "daily-limit"
+      },
+      {
+        "passed": false,
+        "seed": 220653140,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 30947434,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 108801871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 75310871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 17672614,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 97513524,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 83263549,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 45010516,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 113617900,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 172634492,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 188825073,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 70173204,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 160014607,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 107389559,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 128715260,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 119512062,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 133764137,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 235233781,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 152171597,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 189533618,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 229462419,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 82466114,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 185953042,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 191521271,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 168277161,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 186669067,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 163016119,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 119118619,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 170552553,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 96057030,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 12817119,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 1769095,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 101568778,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 151740627,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 216475793,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 77759068,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 152854144,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 52786455,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 169229094,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 102212683,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 54467101,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 106507104,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 152444868,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 216303281,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 123157485,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 73233542,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 207453076,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 4556739,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 132671040,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 120674551,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 266517000,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 94018494,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 102848166,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 112302946,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 20759552,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191236994,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 2898136,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 42691598,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 256757467,
+        "task": "saturating-move"
+      },
+      {
+        "passed": false,
+        "seed": 47018776,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 95199405,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 266983713,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 158548517,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 185619968,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 39873947,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 160665599,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 12906393,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 40623187,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 148025244,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 187513121,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 117579183,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 257297007,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 63722861,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 259392713,
+        "task": "clamped-negation"
+      }
+    ],
+    "scores": [
+      {
+        "passed": true,
+        "seed": 216961207,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 151519206,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22473374,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 6020469,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 16894141,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 175784689,
+        "task": "daily-limit"
+      },
+      {
+        "passed": false,
+        "seed": 35045723,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 214340585,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 180835153,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 115736846,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 160772751,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 82030209,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 74148438,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 158629546,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 229284533,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 251958378,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 76320567,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 232285892,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 108621814,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 24099244,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 136515047,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191771747,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": false,
+        "seed": 253081397,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 96467173,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 20383499,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 121918431,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 138163537,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 161192378,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 100372430,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 177897507,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 194151866,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 215444123,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 268266757,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 77794874,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 174985587,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 192874643,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 71958258,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 1525643,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 252576237,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 127290426,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 175191872,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 31565596,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22843165,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 190467304,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 19264130,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 30192784,
+        "task": "daily-limit"
+      },
+      {
+        "passed": false,
+        "seed": 220653140,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 30947434,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 108801871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 75310871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 17672614,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 97513524,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 83263549,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 45010516,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 113617900,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 172634492,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 188825073,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 70173204,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 160014607,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 107389559,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 128715260,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 119512062,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 133764137,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 235233781,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 152171597,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 189533618,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 229462419,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 82466114,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 185953042,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 191521271,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 168277161,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 186669067,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 163016119,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 119118619,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 170552553,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 96057030,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 12817119,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 1769095,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 101568778,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 151740627,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 216475793,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 77759068,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 152854144,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 52786455,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 169229094,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 102212683,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 54467101,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 106507104,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 152444868,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 216303281,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 123157485,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 73233542,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 207453076,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 4556739,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 132671040,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 120674551,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 266517000,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 94018494,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 102848166,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 112302946,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 20759552,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191236994,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 2898136,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 42691598,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 256757467,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 47018776,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 95199405,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 266983713,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 158548517,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 185619968,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 39873947,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 160665599,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 12906393,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 40623187,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 148025244,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 187513121,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 117579183,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 257297007,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 63722861,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 259392713,
+        "task": "clamped-negation"
+      }
+    ],
+    "trace": [
+      {
+        "passed": true,
+        "seed": 216961207,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 151519206,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22473374,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 6020469,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 16894141,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 175784689,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 35045723,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 214340585,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 180835153,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 115736846,
+        "task": "latency-credit"
+      },
+      {
+        "passed": true,
+        "seed": 160772751,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 82030209,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 74148438,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 158629546,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 229284533,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 251958378,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 76320567,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 232285892,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 108621814,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 24099244,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 136515047,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191771747,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": false,
+        "seed": 253081397,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 96467173,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 20383499,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 121918431,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 138163537,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 161192378,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 100372430,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 177897507,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 194151866,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 215444123,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 268266757,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 77794874,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 174985587,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 192874643,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 71958258,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 1525643,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 252576237,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 127290426,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 175191872,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 31565596,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 22843165,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 190467304,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 19264130,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 30192784,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 220653140,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 30947434,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 108801871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 75310871,
+        "task": "latency-credit"
+      },
+      {
+        "passed": true,
+        "seed": 17672614,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 97513524,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 83263549,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 45010516,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 113617900,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 172634492,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 188825073,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 70173204,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 160014607,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 107389559,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 128715260,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 119512062,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": false,
+        "seed": 133764137,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 235233781,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 152171597,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 189533618,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 229462419,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 82466114,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 185953042,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 191521271,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 168277161,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 186669067,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": true,
+        "seed": 163016119,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 119118619,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 170552553,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 96057030,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": true,
+        "seed": 12817119,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 1769095,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": true,
+        "seed": 101568778,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 151740627,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": true,
+        "seed": 216475793,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 77759068,
+        "task": "lot-count"
+      },
+      {
+        "passed": true,
+        "seed": 152854144,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 52786455,
+        "task": "odd-tick"
+      },
+      {
+        "passed": true,
+        "seed": 169229094,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 102212683,
+        "task": "daily-limit"
+      },
+      {
+        "passed": true,
+        "seed": 54467101,
+        "task": "basis-points"
+      },
+      {
+        "passed": true,
+        "seed": 106507104,
+        "task": "basis-points"
+      },
+      {
+        "passed": false,
+        "seed": 152444868,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 216303281,
+        "task": "latency-credit"
+      },
+      {
+        "passed": false,
+        "seed": 123157485,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": false,
+        "seed": 73233542,
+        "task": "queue-cycle"
+      },
+      {
+        "passed": true,
+        "seed": 207453076,
+        "task": "penalty-band"
+      },
+      {
+        "passed": true,
+        "seed": 4556739,
+        "task": "penalty-band"
+      },
+      {
+        "passed": false,
+        "seed": 132671040,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 120674551,
+        "task": "two-sided-spread"
+      },
+      {
+        "passed": false,
+        "seed": 266517000,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": false,
+        "seed": 94018494,
+        "task": "stride-boundary"
+      },
+      {
+        "passed": true,
+        "seed": 102848166,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 112302946,
+        "task": "discount-cap"
+      },
+      {
+        "passed": true,
+        "seed": 20759552,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 191236994,
+        "task": "rotate-backward"
+      },
+      {
+        "passed": true,
+        "seed": 2898136,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": false,
+        "seed": 42691598,
+        "task": "scale-ceiling"
+      },
+      {
+        "passed": true,
+        "seed": 256757467,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 47018776,
+        "task": "saturating-move"
+      },
+      {
+        "passed": true,
+        "seed": 95199405,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 266983713,
+        "task": "clock-age"
+      },
+      {
+        "passed": true,
+        "seed": 158548517,
+        "task": "integer-weight"
+      },
+      {
+        "passed": true,
+        "seed": 185619968,
+        "task": "integer-weight"
+      },
+      {
+        "passed": false,
+        "seed": 39873947,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 160665599,
+        "task": "midpoint-clamp"
+      },
+      {
+        "passed": false,
+        "seed": 12906393,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 40623187,
+        "task": "exclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 148025244,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 187513121,
+        "task": "scaled-offset"
+      },
+      {
+        "passed": false,
+        "seed": 117579183,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 257297007,
+        "task": "inclusive-gap"
+      },
+      {
+        "passed": false,
+        "seed": 63722861,
+        "task": "clamped-negation"
+      },
+      {
+        "passed": false,
+        "seed": 259392713,
+        "task": "clamped-negation"
+      }
+    ]
+  }
+}
