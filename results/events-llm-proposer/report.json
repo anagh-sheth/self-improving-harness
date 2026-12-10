@@ -1,0 +1,2679 @@
+{
+  "budget_curve": {
+    "solve_rates": {
+      "baseline": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.225,
+        0.225
+      ],
+      "random": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.225,
+        0.225
+      ],
+      "scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.225,
+        0.225
+      ],
+      "trace": [
+        0.0,
+        0.0,
+        0.0,
+        0.275,
+        0.4,
+        0.4
+      ],
+      "trace_global": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.225,
+        0.225
+      ]
+    },
+    "thresholds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unit": "calls"
+  },
+  "decisions": [
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 2,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 12,
+        "calls_per_solved": 6.0,
+        "model_calls": 12,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.015174,
+        "trials": 6
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/random/1",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 0,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.026473,
+        "trials": 6
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/random/2",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "expand",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.082802,
+        "trials": 6
+      },
+      "evidence": [],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The choice of 'expand' in the given policy change is beneficial for the coding agent. It reveals full assertions, which can lead to more comprehensive testing and improved code quality.",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/scores/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 560
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 0,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.024795,
+        "trials": 6
+      },
+      "evidence": [],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The change to add a planning call (C5) allows the agent to take a step back and consider the overall goal before making a decision on whether to continue with the current edits or to stop. This could ",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/scores/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 610
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "expand",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.109033,
+        "trials": 6
+      },
+      "evidence": [
+        "b70245a2ea86a624"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The 'expand' edit choice improves the public tests by revealing full assertions. It includes a counterexample that demonstrates the expansion of the code with full assertions, making the agent more up",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/trace/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2321
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 1,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 18,
+        "calls_per_solved": 3.0,
+        "model_calls": 18,
+        "pass_rate": 1.0,
+        "solved": 6,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 1.084232,
+        "trials": 6
+      },
+      "evidence": [
+        "0374c9f52ba2216a"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The trace evidence shows that the code agent did not improve the public tests after the first failure, indicating that the current policy is not helping with the coding tasks. The replan_after setting",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/trace/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": 2366
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.022027,
+        "trials": 6
+      },
+      "evidence": [
+        "b70245a2ea86a624"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The feedback 'counterexamples' suggests that the current code does not handle all possible scenarios correctly. Adding full assertions and replan after 1 edit can help address these issues.",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/trace_global/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2319
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "status",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 0,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 24,
+        "calls_per_solved": null,
+        "model_calls": 24,
+        "pass_rate": 0.0,
+        "solved": 0,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.025459,
+        "trials": 6
+      },
+      "evidence": [
+        "0374c9f52ba2216a"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The policy change C8 adds a feedback parameter 'status' to the edits, which improves the public tests by providing a clear indication of whether the edits are successful or not. This change is likely\u7ee9",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.220494,
+        "trials": 6
+      },
+      "key": "17/trace_global/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2371
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.020676,
+        "trials": 6
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/random/1",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": false,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 0,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.030413,
+        "trials": 6
+      },
+      "evidence": [],
+      "hypothesis": null,
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/random/2",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "random",
+      "tokens": null
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "expand",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.093165,
+        "trials": 6
+      },
+      "evidence": [],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The 'on_stall' change is currently set to 'expand', which means the agent will keep trying to resolve the edit without giving up. This approach is effective for handling two failed edits without full,",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/scores/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 565
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "stop",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 17,
+        "calls_per_solved": 5.666666666666667,
+        "model_calls": 17,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.095884,
+        "trials": 6
+      },
+      "evidence": [],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The 'on_stall' policy change with 'stop' is recommended to handle two failed edits without improved public tests, as it prevents the agent from repeating the last failed edit, which could lead to the ",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/scores/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": 612
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "expand",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.107324,
+        "trials": 6
+      },
+      "evidence": [
+        "8e8d9c30277ece92"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The `on_stall` change to `expand` improves the coding agent by providing full assertions, which can help in identifying and fixing issues more efficiently. This change also reduces the number of edits",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/trace/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2329
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 1
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.096932,
+        "trials": 6
+      },
+      "evidence": [
+        "8e8d9c30277ece92"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The incumbent policy already has retain_attempts set to 1, which means it already tries at least once to improve the coding agent's performance without any stalled edits. The new policy change (C6) to",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/trace/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2377
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "counterexamples",
+        "max_edits": 4,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 10.0,
+        "model_calls": 20,
+        "pass_rate": 0.3333333333333333,
+        "solved": 2,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.02568,
+        "trials": 6
+      },
+      "evidence": [
+        "8e8d9c30277ece92"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The counterexample provided in E1 demonstrates that the current policy does not handle the case where `value` is negative, which can lead to incorrect results. Adding a feedback option for `counterex`",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/trace_global/1",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": false,
+      "source": "proposer",
+      "tokens": 2332
+    },
+    {
+      "called": true,
+      "candidate": {
+        "feedback": "full",
+        "max_edits": 3,
+        "on_stall": "off",
+        "replan_after": 2,
+        "retain_attempts": 2
+      },
+      "candidate_dev": {
+        "calls_missing_usage": 17,
+        "calls_per_solved": 5.666666666666667,
+        "model_calls": 17,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.10462,
+        "trials": 6
+      },
+      "evidence": [
+        "855ab090df906f48"
+      ],
+      "fingerprint": "b13002-e339c7d31",
+      "hypothesis": "The task is to find the latest snapshot, which involves a subtraction operation. The previous version of the agent did not correctly handle the subtraction of negative values, resulting in incorrect `",
+      "incumbent_dev": {
+        "calls_missing_usage": 20,
+        "calls_per_solved": 6.666666666666667,
+        "model_calls": 20,
+        "pass_rate": 0.5,
+        "solved": 3,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.11901,
+        "trials": 6
+      },
+      "key": "31/trace_global/2",
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+      "parent": "54285d1e4dce",
+      "promoted": true,
+      "source": "proposer",
+      "tokens": 2371
+    }
+  ],
+  "family_paired_pass_rate": {
+    "trace_minus_baseline": {
+      "delta": 0.175,
+      "family_clusters": 5,
+      "interval_95": [
+        0.025,
+        0.35
+      ],
+      "per_family_delta": {
+        "book-rebuild": 0.25,
+        "cancellation": 0.125,
+        "deduplication": 0.5,
+        "risk-filter": 0,
+        "side-routing": 0
+      }
+    },
+    "trace_minus_random": {
+      "delta": 0.175,
+      "family_clusters": 5,
+      "interval_95": [
+        0.025,
+        0.35
+      ],
+      "per_family_delta": {
+        "book-rebuild": 0.25,
+        "cancellation": 0.125,
+        "deduplication": 0.5,
+        "risk-filter": 0,
+        "side-routing": 0
+      }
+    },
+    "trace_minus_scores": {
+      "delta": 0.175,
+      "family_clusters": 5,
+      "interval_95": [
+        0.025,
+        0.35
+      ],
+      "per_family_delta": {
+        "book-rebuild": 0.25,
+        "cancellation": 0.125,
+        "deduplication": 0.5,
+        "risk-filter": 0,
+        "side-routing": 0
+      }
+    },
+    "trace_minus_trace_global": {
+      "delta": 0.175,
+      "family_clusters": 5,
+      "interval_95": [
+        0.025,
+        0.35
+      ],
+      "per_family_delta": {
+        "book-rebuild": 0.25,
+        "cancellation": 0.125,
+        "deduplication": 0.5,
+        "risk-filter": 0,
+        "side-routing": 0
+      }
+    }
+  },
+  "frozen_selection": {
+    "17": {
+      "random": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 2.988488,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 2,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 8,
+              "calls_per_solved": null,
+              "model_calls": 8,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.01366,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 0,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 16,
+              "calls_per_solved": null,
+              "model_calls": 16,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.0278,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "scores": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 2.988488,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "expand",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.52694,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 0,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 16,
+              "calls_per_solved": null,
+              "model_calls": 16,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.0278,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "trace": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 2.988488,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 1,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 18,
+              "calls_per_solved": 9.0,
+              "model_calls": 18,
+              "pass_rate": 0.5,
+              "solved": 2,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.784603,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "expand",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.52694,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 1,
+          "retain_attempts": 2
+        }
+      },
+      "trace_global": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 2.988488,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": null,
+              "model_calls": 17,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.273906,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "status",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 0,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 16,
+              "calls_per_solved": null,
+              "model_calls": 16,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.016987,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      }
+    },
+    "31": {
+      "random": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.71383,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": null,
+              "model_calls": 17,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.252801,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 0,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 16,
+              "calls_per_solved": null,
+              "model_calls": 16,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.025495,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "scores": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.71383,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "stop",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 15,
+              "calls_per_solved": null,
+              "model_calls": 15,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.66282,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "expand",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.429559,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "trace": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.71383,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "expand",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.429559,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 1
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.410945,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      },
+      "trace_global": {
+        "finalists": [
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 19,
+              "calls_per_solved": 19.0,
+              "model_calls": 19,
+              "pass_rate": 0.25,
+              "solved": 1,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 1.71383,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "full",
+              "max_edits": 3,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 15,
+              "calls_per_solved": null,
+              "model_calls": 15,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.595049,
+              "trials": 4
+            }
+          },
+          {
+            "policy": {
+              "feedback": "counterexamples",
+              "max_edits": 4,
+              "on_stall": "off",
+              "replan_after": 2,
+              "retain_attempts": 2
+            },
+            "validation": {
+              "calls_missing_usage": 17,
+              "calls_per_solved": null,
+              "model_calls": 17,
+              "pass_rate": 0.0,
+              "solved": 0,
+              "tokens": null,
+              "tokens_per_solved": null,
+              "total_rollout_seconds": 0.252801,
+              "trials": 4
+            }
+          }
+        ],
+        "policy": {
+          "feedback": "full",
+          "max_edits": 4,
+          "on_stall": "off",
+          "replan_after": 2,
+          "retain_attempts": 2
+        }
+      }
+    }
+  },
+  "manifest": {
+    "adaptive": true,
+    "backend": "hybrid",
+    "base_url": "http://127.0.0.1:18723/v1",
+    "benchmark_sha256": "42019712f75e115eafa5c96f53345484995bfaf7b9fb846811eaec55836c9d3b",
+    "budget": 2,
+    "call_cap": 5,
+    "dev_trials": 1,
+    "json_mode": true,
+    "max_completion_tokens": 128,
+    "pilot": false,
+    "proposal_catalog": true,
+    "proposer": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+    "provider_seed_requested": true,
+    "python": "3.10.0",
+    "runtime_sha256": "3bd75a8d46a94d5dae7330adb8e33fc505ef9703c44bb26b41c326007bc39767",
+    "seeds": [
+      17,
+      31
+    ],
+    "solver": "symbolic-v1",
+    "suite": "streams",
+    "synthetic": false,
+    "task_counts": {
+      "dev": 6,
+      "test": 10,
+      "validation": 4
+    },
+    "test_trials": 2,
+    "token_ceiling": null
+  },
+  "optimization_cost": {
+    "random": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 72,
+        "calls_per_solved": 9.0,
+        "model_calls": 72,
+        "pass_rate": 0.3333333333333333,
+        "solved": 8,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.092736,
+        "trials": 24
+      },
+      "candidate_evaluations": 4,
+      "fallbacks": 0,
+      "proposer_calls": 0,
+      "proposer_tokens": 0
+    },
+    "scores": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 77,
+        "calls_per_solved": 7.0,
+        "model_calls": 77,
+        "pass_rate": 0.4583333333333333,
+        "solved": 11,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.296646,
+        "trials": 24
+      },
+      "candidate_evaluations": 4,
+      "fallbacks": 0,
+      "proposer_calls": 4,
+      "proposer_tokens": 2347
+    },
+    "trace": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 78,
+        "calls_per_solved": 5.2,
+        "model_calls": 78,
+        "pass_rate": 0.625,
+        "solved": 15,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 1.397521,
+        "trials": 24
+      },
+      "candidate_evaluations": 4,
+      "fallbacks": 0,
+      "proposer_calls": 4,
+      "proposer_tokens": 9393
+    },
+    "trace_global": {
+      "candidate_dev_rollouts": {
+        "calls_missing_usage": 81,
+        "calls_per_solved": 11.571428571428571,
+        "model_calls": 81,
+        "pass_rate": 0.2916666666666667,
+        "solved": 7,
+        "tokens": null,
+        "tokens_per_solved": null,
+        "total_rollout_seconds": 0.177786,
+        "trials": 24
+      },
+      "candidate_evaluations": 4,
+      "fallbacks": 0,
+      "proposer_calls": 4,
+      "proposer_tokens": 9393
+    }
+  },
+  "paired_pass_rate": {
+    "trace_minus_baseline": {
+      "delta": 0.175,
+      "interval_95": [
+        0.05,
+        0.325
+      ],
+      "per_task_delta": {
+        "book-recovery": 0.5,
+        "cancel-release": 0,
+        "depth-restore": 0,
+        "idempotent-fill": 0.5,
+        "late-cancel": 0.25,
+        "late-margin": 0,
+        "margin-excess": 0,
+        "replay-cutoff": 0.5,
+        "signed-ledger": 0,
+        "signed-ledger-snapshot": 0
+      },
+      "task_clusters": 10
+    },
+    "trace_minus_random": {
+      "delta": 0.175,
+      "interval_95": [
+        0.05,
+        0.325
+      ],
+      "per_task_delta": {
+        "book-recovery": 0.5,
+        "cancel-release": 0,
+        "depth-restore": 0,
+        "idempotent-fill": 0.5,
+        "late-cancel": 0.25,
+        "late-margin": 0,
+        "margin-excess": 0,
+        "replay-cutoff": 0.5,
+        "signed-ledger": 0,
+        "signed-ledger-snapshot": 0
+      },
+      "task_clusters": 10
+    },
+    "trace_minus_scores": {
+      "delta": 0.175,
+      "interval_95": [
+        0.05,
+        0.325
+      ],
+      "per_task_delta": {
+        "book-recovery": 0.5,
+        "cancel-release": 0,
+        "depth-restore": 0,
+        "idempotent-fill": 0.5,
+        "late-cancel": 0.25,
+        "late-margin": 0,
+        "margin-excess": 0,
+        "replay-cutoff": 0.5,
+        "signed-ledger": 0,
+        "signed-ledger-snapshot": 0
+      },
+      "task_clusters": 10
+    },
+    "trace_minus_trace_global": {
+      "delta": 0.175,
+      "interval_95": [
+        0.05,
+        0.325
+      ],
+      "per_task_delta": {
+        "book-recovery": 0.5,
+        "cancel-release": 0,
+        "depth-restore": 0,
+        "idempotent-fill": 0.5,
+        "late-cancel": 0.25,
+        "late-margin": 0,
+        "margin-excess": 0,
+        "replay-cutoff": 0.5,
+        "signed-ledger": 0,
+        "signed-ledger-snapshot": 0
+      },
+      "task_clusters": 10
+    }
+  },
+  "recorded_evaluations": {
+    "baseline_dev": {
+      "calls_missing_usage": 40,
+      "calls_per_solved": 6.666666666666667,
+      "model_calls": 40,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.5,
+      "solved": 6,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 0.339504,
+      "trials": 12
+    },
+    "search_dev": {
+      "calls_missing_usage": 308,
+      "calls_per_solved": 7.512195121951219,
+      "model_calls": 308,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.4270833333333333,
+      "solved": 41,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 1.964689,
+      "trials": 96
+    },
+    "test": {
+      "calls_missing_usage": 216,
+      "calls_per_solved": 10.8,
+      "model_calls": 216,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.3333333333333333,
+      "solved": 20,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 19.367413,
+      "trials": 60
+    },
+    "validation": {
+      "calls_missing_usage": 233,
+      "calls_per_solved": 33.285714285714285,
+      "model_calls": 233,
+      "model_revisions": [
+        [
+          "symbolic-v1",
+          ""
+        ]
+      ],
+      "pass_rate": 0.125,
+      "solved": 7,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 12.722883,
+      "trials": 56
+    }
+  },
+  "test": {
+    "baseline": {
+      "calls_missing_usage": 148,
+      "calls_per_solved": 16.444444444444443,
+      "model_calls": 148,
+      "pass_rate": 0.225,
+      "solved": 9,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 8.306646,
+      "trials": 40
+    },
+    "random": {
+      "calls_missing_usage": 148,
+      "calls_per_solved": 16.444444444444443,
+      "model_calls": 148,
+      "pass_rate": 0.225,
+      "solved": 9,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 8.306646,
+      "trials": 40
+    },
+    "scores": {
+      "calls_missing_usage": 148,
+      "calls_per_solved": 16.444444444444443,
+      "model_calls": 148,
+      "pass_rate": 0.225,
+      "solved": 9,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 8.306646,
+      "trials": 40
+    },
+    "trace": {
+      "calls_missing_usage": 142,
+      "calls_per_solved": 8.875,
+      "model_calls": 142,
+      "pass_rate": 0.4,
+      "solved": 16,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 13.976488,
+      "trials": 40
+    },
+    "trace_global": {
+      "calls_missing_usage": 148,
+      "calls_per_solved": 16.444444444444443,
+      "model_calls": 148,
+      "pass_rate": 0.225,
+      "solved": 9,
+      "tokens": null,
+      "tokens_per_solved": null,
+      "total_rollout_seconds": 8.306646,
+      "trials": 40
+    }
+  },
+  "test_outcomes": {
+    "baseline": [
+      {
+        "passed": false,
+        "seed": 192198995,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 135324534,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 138466547,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 224597276,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 102189819,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 151304490,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": true,
+        "seed": 82940011,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 95161188,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 169034378,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 90457038,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 5650942,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 89861731,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 81964856,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 165402480,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 265576087,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 75926658,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 257059241,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 202745738,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 169212848,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 253911653,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 34184233,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 60945384,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 221935078,
+        "task": "late-cancel"
+      },
+      {
+        "passed": true,
+        "seed": 220744010,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 213124539,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 268321631,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 83694833,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 87952946,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 78419684,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 158749174,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 243617615,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 93573933,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 225169117,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 12722066,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 140251943,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 90825308,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 145795861,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 71575969,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 226841315,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 47594247,
+        "task": "late-margin"
+      }
+    ],
+    "random": [
+      {
+        "passed": false,
+        "seed": 192198995,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 135324534,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 138466547,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 224597276,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 102189819,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 151304490,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": true,
+        "seed": 82940011,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 95161188,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 169034378,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 90457038,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 5650942,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 89861731,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 81964856,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 165402480,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 265576087,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 75926658,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 257059241,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 202745738,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 169212848,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 253911653,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 34184233,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 60945384,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 221935078,
+        "task": "late-cancel"
+      },
+      {
+        "passed": true,
+        "seed": 220744010,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 213124539,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 268321631,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 83694833,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 87952946,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 78419684,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 158749174,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 243617615,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 93573933,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 225169117,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 12722066,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 140251943,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 90825308,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 145795861,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 71575969,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 226841315,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 47594247,
+        "task": "late-margin"
+      }
+    ],
+    "scores": [
+      {
+        "passed": false,
+        "seed": 192198995,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 135324534,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 138466547,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 224597276,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 102189819,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 151304490,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": true,
+        "seed": 82940011,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 95161188,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 169034378,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 90457038,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 5650942,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 89861731,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 81964856,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 165402480,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 265576087,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 75926658,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 257059241,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 202745738,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 169212848,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 253911653,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 34184233,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 60945384,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 221935078,
+        "task": "late-cancel"
+      },
+      {
+        "passed": true,
+        "seed": 220744010,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 213124539,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 268321631,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 83694833,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 87952946,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 78419684,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 158749174,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 243617615,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 93573933,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 225169117,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 12722066,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 140251943,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 90825308,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 145795861,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 71575969,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 226841315,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 47594247,
+        "task": "late-margin"
+      }
+    ],
+    "trace": [
+      {
+        "passed": false,
+        "seed": 192198995,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 135324534,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 138466547,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 224597276,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 102189819,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 151304490,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": true,
+        "seed": 82940011,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 95161188,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 169034378,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": true,
+        "seed": 90457038,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": true,
+        "seed": 5650942,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": true,
+        "seed": 89861731,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": true,
+        "seed": 81964856,
+        "task": "book-recovery"
+      },
+      {
+        "passed": true,
+        "seed": 165402480,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 265576087,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 75926658,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 257059241,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 202745738,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 169212848,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 253911653,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 34184233,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 60945384,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 221935078,
+        "task": "late-cancel"
+      },
+      {
+        "passed": true,
+        "seed": 220744010,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 213124539,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 268321631,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 83694833,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 87952946,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 78419684,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 158749174,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 243617615,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 93573933,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 225169117,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 12722066,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 140251943,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 90825308,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 145795861,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 71575969,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 226841315,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 47594247,
+        "task": "late-margin"
+      }
+    ],
+    "trace_global": [
+      {
+        "passed": false,
+        "seed": 192198995,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 135324534,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 138466547,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 224597276,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 102189819,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 151304490,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": true,
+        "seed": 82940011,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 95161188,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 169034378,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 90457038,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 5650942,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 89861731,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 81964856,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 165402480,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 265576087,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 75926658,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 257059241,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 202745738,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 169212848,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 253911653,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 34184233,
+        "task": "cancel-release"
+      },
+      {
+        "passed": false,
+        "seed": 60945384,
+        "task": "cancel-release"
+      },
+      {
+        "passed": true,
+        "seed": 221935078,
+        "task": "late-cancel"
+      },
+      {
+        "passed": true,
+        "seed": 220744010,
+        "task": "late-cancel"
+      },
+      {
+        "passed": false,
+        "seed": 213124539,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 268321631,
+        "task": "signed-ledger"
+      },
+      {
+        "passed": false,
+        "seed": 83694833,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": true,
+        "seed": 87952946,
+        "task": "signed-ledger-snapshot"
+      },
+      {
+        "passed": false,
+        "seed": 78419684,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 158749174,
+        "task": "idempotent-fill"
+      },
+      {
+        "passed": false,
+        "seed": 243617615,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 93573933,
+        "task": "replay-cutoff"
+      },
+      {
+        "passed": false,
+        "seed": 225169117,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 12722066,
+        "task": "book-recovery"
+      },
+      {
+        "passed": false,
+        "seed": 140251943,
+        "task": "depth-restore"
+      },
+      {
+        "passed": false,
+        "seed": 90825308,
+        "task": "depth-restore"
+      },
+      {
+        "passed": true,
+        "seed": 145795861,
+        "task": "margin-excess"
+      },
+      {
+        "passed": true,
+        "seed": 71575969,
+        "task": "margin-excess"
+      },
+      {
+        "passed": false,
+        "seed": 226841315,
+        "task": "late-margin"
+      },
+      {
+        "passed": false,
+        "seed": 47594247,
+        "task": "late-margin"
+      }
+    ]
+  }
+}

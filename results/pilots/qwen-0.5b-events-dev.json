@@ -1,0 +1,80 @@
+{
+  "manifest": {
+    "adaptive": true,
+    "backend": "endpoint",
+    "base_url": "http://127.0.0.1:18721/v1",
+    "benchmark_sha256": "42019712f75e115eafa5c96f53345484995bfaf7b9fb846811eaec55836c9d3b",
+    "budget": 4,
+    "call_cap": 5,
+    "dev_trials": 1,
+    "json_mode": true,
+    "max_completion_tokens": 128,
+    "pilot": true,
+    "proposer": "qwen2.5-coder-0.5b-q4_k_m",
+    "provider_seed_requested": true,
+    "python": "3.10.0",
+    "runtime_sha256": "fa6a6e305faf2e2f114e0ae2b2aea0975029ef1f1579ceb3aaeb5459bc8a33b5",
+    "seeds": [
+      17
+    ],
+    "solver": "qwen2.5-coder-0.5b-q4_k_m",
+    "suite": "streams",
+    "synthetic": false,
+    "task_counts": {
+      "dev": 6,
+      "test": 10,
+      "validation": 4
+    },
+    "test_trials": 2,
+    "token_ceiling": 4000
+  },
+  "pilot_dev": {
+    "calls_missing_usage": 0,
+    "calls_per_solved": null,
+    "model_calls": 28,
+    "pass_rate": 0.0,
+    "solved": 0,
+    "tokens": 13471,
+    "tokens_per_solved": null,
+    "total_rollout_seconds": 227.226067,
+    "trials": 6
+  },
+  "task_outcomes": [
+    {
+      "family": "position",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "capped-inventory"
+    },
+    {
+      "family": "snapshot",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "latest-snapshot"
+    },
+    {
+      "family": "rounding",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "signed-lots"
+    },
+    {
+      "family": "position",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "ring-index"
+    },
+    {
+      "family": "snapshot",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "exposure-ceiling"
+    },
+    {
+      "family": "counting",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "trade-counter"
+    }
+  ]
+}

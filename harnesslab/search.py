@@ -4,9 +4,9 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict
 import random
 
-from .metrics import paired_pass_delta, summarize
-from .model import PROPOSER
-from .policy import CHOICES, Policy, policy_space
+from .metrics import budget_curve, paired_pass_delta, summarize
+from .model import CATALOG_PROPOSER, PROPOSER
+from .policy import Policy, choices, policy_space
 from .runner import digest, rollout
 
 METHODS = ("trace", "scores", "random")
@@ -23,6 +23,14 @@ class Experiment:
         self.proposer = proposer
         self.journal = journal
         self.config = config
+        self.methods = METHODS + ("trace_global",) if config.get("adaptive") else METHODS
+
+    def rank(self, rows):
+        if self.config.get("token_ceiling") is not None:
+            return sum(row["passed"] for row in rows), -sum(
+                call["tokens"] for row in rows for call in row["calls"]
+            )
+        return rank(rows)
 
     def evaluate(self, scope, split, policy, search_seed, trials):
         if split == "test" and self.journal.get("freeze", "selection") is None:
@@ -46,7 +54,10 @@ class Experiment:
                         raise ValueError(f"rollout checkpoint mismatch: {key}")
                     results[key] = cached
                 else:
-                    future = executor.submit(rollout, task, policy, self.solver, seed)
+                    future = executor.submit(
+                        rollout, task, policy, self.solver, seed,
+                        self.config.get("call_cap"), self.config.get("token_ceiling"),
+                    )
                     pending[future] = key
             errors = []
             for future in as_completed(pending):
@@ -68,14 +79,26 @@ class Experiment:
         if recorded is not None:
             return recorded
 
+        adaptive = self.config.get("adaptive", False) and method != "trace_global"
+        space = policy_space(adaptive)
         neighbors = [
-            policy for policy in policy_space()
+            policy for policy in space
             if policy not in evaluated
             and sum(x != y for x, y in zip(asdict(policy).values(), asdict(incumbent).values())) <= 2
         ]
         if not neighbors:
             # Both adaptive arms and random search follow the same expansion rule.
-            neighbors = [policy for policy in policy_space() if policy not in evaluated]
+            neighbors = [policy for policy in space if policy not in evaluated]
+        catalog = {}
+        if self.config.get("proposal_catalog"):
+            incumbent_values = asdict(incumbent)
+            edits = [(p, {name: value for name, value in asdict(p).items() if incumbent_values[name] != value})
+                     for p in neighbors]
+            order = random.Random(rollout_seed(seed, slot, "catalog"))
+            order.shuffle(edits)
+            chosen = sorted(edits, key=lambda pair: len(pair[1]))[:10]
+            catalog = {f"C{index}": (policy, patch) for index, (policy, patch) in enumerate(chosen, 1)}
+            neighbors = [policy for policy, _ in catalog.values()]
         rng = random.Random(rollout_seed(seed, slot, method + "/proposal"))
         decision = {
             "candidate": asdict(rng.choice(neighbors)), "source": "random",
@@ -83,31 +106,49 @@ class Experiment:
             "parent": digest(asdict(incumbent))[:12],
         }
         if method != "random":
-            traces = representative_traces(rows) if method == "trace" else []
+            traces = representative_traces(rows) if method in {"trace", "trace_global"} else []
+            evidence_ids = {f"E{index}": trace["id"] for index, trace in enumerate(traces, 1)}
+            trace_packet = [trace | {"id": alias} for trace, alias in zip(traces, evidence_ids)]
+            summary = summarize(rows)
+            scores = {key: summary[key] for key in ("solved", "trials", "model_calls", "tokens")}
             payload = {
-                "incumbent": asdict(incumbent), "scores": summarize(rows),
-                "evaluated": [asdict(policy) for policy in evaluated], "choices": CHOICES,
-                "traces": traces,
+                "incumbent": asdict(incumbent), "scores": scores,
+                "evaluated": [asdict(policy) for policy in evaluated], "choices": choices(adaptive),
+                "traces": trace_packet,
             }
-            reply = self.proposer.call(PROPOSER, payload, rollout_seed(seed, slot, "proposer"))
+            instruction = PROPOSER
+            if catalog:
+                instruction = CATALOG_PROPOSER
+                payload["catalog"] = [{"id": key, "edits": edits} for key, (_, edits) in catalog.items()]
+            reply = self.proposer.call(instruction, payload, rollout_seed(seed, slot, "proposer"))
             decision.update(called=True, tokens=reply.tokens, model=reply.model, fingerprint=reply.fingerprint)
             try:
-                candidate = incumbent.patch(reply.data.get("edits"))
-                evidence = reply.data.get("evidence")
-                hypothesis = reply.data.get("hypothesis")
+                if catalog:
+                    selected = reply.data.get("choice")
+                    if not isinstance(selected, str) or selected not in catalog:
+                        raise ValueError("invalid catalog choice")
+                    candidate, _ = catalog[selected]
+                    citation = reply.data.get("evidence")
+                    evidence = [] if citation == "none" else [citation]
+                    hypothesis = reply.data.get("reason")
+                else:
+                    candidate = incumbent.patch(reply.data.get("edits"))
+                    evidence = reply.data.get("evidence")
+                    hypothesis = reply.data.get("hypothesis")
                 if candidate not in neighbors:
                     raise ValueError("candidate already evaluated")
                 if not isinstance(hypothesis, str) or not hypothesis.strip() or len(hypothesis) > 1000:
                     raise ValueError("invalid hypothesis")
-                ids = {trace["id"] for trace in traces}
+                ids = evidence_ids.keys()
                 if (not isinstance(evidence, list) or len(evidence) > len(ids)
                         or any(not isinstance(item, str) or item not in ids for item in evidence)
                         or (ids and not evidence)):
                     raise ValueError("invalid trace citations")
                 decision.update(candidate=asdict(candidate), source="proposer", hypothesis=hypothesis,
-                                evidence=evidence)
+                                evidence=[evidence_ids[alias] for alias in evidence])
             except ValueError as exc:
-                decision.update(source="random_fallback", fallback_reason=str(exc))
+                decision.update(source="random_fallback", fallback_reason=str(exc),
+                                rejected_reply=reply.data)
         self.journal.put("proposal", key, decision)
         return decision
 
@@ -120,7 +161,7 @@ class Experiment:
             candidate = Policy(**decision["candidate"])
             outcome = self.evaluate(f"{seed}/{method}/{slot}", "dev", candidate, seed, self.config["dev_trials"])
             archive[candidate] = outcome
-            promoted = rank(outcome) > rank(rows)
+            promoted = self.rank(outcome) > self.rank(rows)
             before = summarize(rows)
             if promoted:
                 incumbent, rows = candidate, outcome
@@ -130,31 +171,44 @@ class Experiment:
                     "promoted": promoted, "incumbent_dev": before, "candidate_dev": summarize(outcome)
                 })
         # Validation sees only the baseline and the two best distinct dev candidates.
-        finalists = sorted((p for p in archive if p != baseline), key=lambda p: rank(archive[p]), reverse=True)[:2]
+        finalists = sorted((p for p in archive if p != baseline), key=lambda p: self.rank(archive[p]), reverse=True)[:2]
         finalists.insert(0, baseline)
         validation = [
             self.evaluate(f"{seed}/validation/{digest(asdict(policy))}", "validation",
                           policy, seed, self.config["dev_trials"])
             for policy in finalists
         ]
-        winner = max(range(len(finalists)), key=lambda index: rank(validation[index]))
+        winner = max(range(len(finalists)), key=lambda index: self.rank(validation[index]))
         return {
             "policy": asdict(finalists[winner]),
             "finalists": [{"policy": asdict(policy), "validation": summarize(outcome)}
                           for policy, outcome in zip(finalists, validation)],
         }
 
+    def baseline(self):
+        if self.config.get("adaptive"):
+            return Policy(feedback="full", max_edits=4)
+        return Policy()
+
+    def pilot(self):
+        seed = self.config["seeds"][0]
+        baseline = self.baseline()
+        rows = self.evaluate(f"{seed}/baseline", "dev", baseline, seed, self.config["dev_trials"])
+        return {"pilot_dev": summarize(rows), "task_outcomes": [
+            {key: row[key] for key in ("task", "family", "passed", "stop_reason")} for row in rows
+        ]}
+
     def run(self):
-        baseline = Policy()
+        baseline = self.baseline()
         frozen = self.journal.get("freeze", "selection")
         if frozen is None:
             frozen = {
-                str(seed): {method: self.search(method, seed, baseline) for method in METHODS}
+                str(seed): {method: self.search(method, seed, baseline) for method in self.methods}
                 for seed in self.config["seeds"]
             }
             self.journal.put("freeze", "selection", frozen)
 
-        test = {method: [] for method in ("baseline", *METHODS)}
+        test = {method: [] for method in ("baseline", *self.methods)}
         for seed in self.config["seeds"]:
             choices = {"baseline": asdict(baseline)}
             choices.update({method: selection["policy"] for method, selection in frozen[str(seed)].items()})
@@ -171,8 +225,13 @@ class Experiment:
             },
             "paired_pass_rate": {
                 f"trace_minus_{control}": paired_pass_delta(test["trace"], test[control])
-                for control in ("baseline", "scores", "random")
+                for control in test if control != "trace"
             },
+            "family_paired_pass_rate": {
+                f"trace_minus_{control}": paired_pass_delta(test["trace"], test[control], cluster_key="family")
+                for control in test if control != "trace"
+            },
+            "budget_curve": budget_curve(test, self.config.get("call_cap"), self.config.get("token_ceiling")),
             "optimization_cost": self.optimization_cost(),
             "recorded_evaluations": self.recorded_evaluations(),
             "decisions": [value | {"key": key} for key, value in self.journal.rows("decision")],
@@ -201,7 +260,7 @@ class Experiment:
         records = self.journal.rows("proposal")
         attempts = self.journal.rows("rollout")
         result = {}
-        for method in METHODS:
+        for method in self.methods:
             proposals = [item for key, item in records if key.split("/")[1] == method]
             calls = [item for item in proposals if item["called"]]
             trial_rows = [item for key, item in attempts if key.split("/")[1] == method]
@@ -225,8 +284,21 @@ def representative_traces(rows, limit=3):
     ranked = sorted(rows, key=lambda row: (row["passed"], -len(row["calls"]), row["task"], row["seed"]))
     return [{
         "id": trace_id(row),
-        "task": row["task"], "task_passed": row["passed"], "steps": row["trace"][:5],
+        "task": row["task"], "task_passed": row["passed"], "steps": [compact_step(step) for step in row["trace"][:5]],
     } for row in ranked[:limit]]
+
+
+def compact_step(step):
+    if step["kind"] != "edit":
+        return step
+    public = step["public"]
+    failed = [case for case in public["cases"] if case["actual"] != case["expected"]]
+    return {
+        "kind": "edit", "expression": step["expression"], "passed": public["passed"],
+        "total": public["total"], "error": public.get("error"),
+        "counterexample": failed[0] if failed else None,
+        "stall_action": step["stall_action"],
+    }
 
 
 def trace_id(row):

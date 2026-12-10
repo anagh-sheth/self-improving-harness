@@ -1,0 +1,80 @@
+{
+  "manifest": {
+    "adaptive": true,
+    "backend": "endpoint",
+    "base_url": "http://127.0.0.1:18722/v1",
+    "benchmark_sha256": "42019712f75e115eafa5c96f53345484995bfaf7b9fb846811eaec55836c9d3b",
+    "budget": 4,
+    "call_cap": 4,
+    "dev_trials": 1,
+    "json_mode": true,
+    "max_completion_tokens": 100,
+    "pilot": true,
+    "proposer": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+    "provider_seed_requested": true,
+    "python": "3.10.0",
+    "runtime_sha256": "1cc1652a0d4f7cd2d1b29f9056ed631567d3f8099e0f21d018963cbfde04ccbe",
+    "seeds": [
+      17
+    ],
+    "solver": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+    "suite": "streams",
+    "synthetic": false,
+    "task_counts": {
+      "dev": 6,
+      "test": 10,
+      "validation": 4
+    },
+    "test_trials": 2,
+    "token_ceiling": 3500
+  },
+  "pilot_dev": {
+    "calls_missing_usage": 0,
+    "calls_per_solved": 21.0,
+    "model_calls": 21,
+    "pass_rate": 0.16666666666666666,
+    "solved": 1,
+    "tokens": 12594,
+    "tokens_per_solved": 12594.0,
+    "total_rollout_seconds": 298.457068,
+    "trials": 6
+  },
+  "task_outcomes": [
+    {
+      "family": "position",
+      "passed": true,
+      "stop_reason": "public_pass",
+      "task": "capped-inventory"
+    },
+    {
+      "family": "snapshot",
+      "passed": false,
+      "stop_reason": "call_cap",
+      "task": "latest-snapshot"
+    },
+    {
+      "family": "rounding",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "signed-lots"
+    },
+    {
+      "family": "position",
+      "passed": false,
+      "stop_reason": "call_cap",
+      "task": "ring-index"
+    },
+    {
+      "family": "snapshot",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "exposure-ceiling"
+    },
+    {
+      "family": "counting",
+      "passed": false,
+      "stop_reason": "edit_limit",
+      "task": "trade-counter"
+    }
+  ]
+}

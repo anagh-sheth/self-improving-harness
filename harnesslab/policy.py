@@ -8,6 +8,7 @@ CHOICES = {
     "replan_after": (0, 1, 2),
     "max_edits": (2, 3, 4),
     "retain_attempts": (1, 2),
+    "on_stall": ("off", "expand", "replan", "stop"),
 }
 
 
@@ -17,6 +18,7 @@ class Policy:
     replan_after: int = 2
     max_edits: int = 3
     retain_attempts: int = 2
+    on_stall: str = "off"
 
     def __post_init__(self):
         for name, value in asdict(self).items():
@@ -32,5 +34,13 @@ class Policy:
         return candidate
 
 
-def policy_space():
-    return [Policy(**dict(zip(CHOICES, values))) for values in product(*CHOICES.values())]
+def choices(adaptive):
+    if adaptive:
+        return CHOICES
+    return {name: values for name, values in CHOICES.items() if name != "on_stall"}
+
+
+def policy_space(adaptive=False):
+    options = choices(adaptive)
+    return [Policy(**dict(zip(options, values))) for values in product(*options.values())]
+

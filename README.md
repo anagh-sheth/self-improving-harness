@@ -1,67 +1,109 @@
 # HarnessLab
 
-HarnessLab searches over the control flow of a coding agent while keeping the solver fixed. An outer loop inspects execution traces and proposes changes to retry, replanning, and feedback policies. The experiment tests whether the trace-informed proposer finds better policies than a scores-only proposer or random search under the same candidate evaluation budget.
+HarnessLab tests whether execution traces help an optimizer find better control policies for a fixed coding agent. It proposes typed policy edits, benches them against an incumbent, and freezes finalists before opening the holdout. The same runner supports a local symbolic solver, an LLM solver, or a symbolic solver with an LLM proposer.
 
-The workload is numerical repair: tick and lot rounding, bounded inventory and fixed-point transformations, circular counters, and related data kernels. The solver edits one bounded integer expression per task. Public assertions guide repair. A separate scorer checks candidates against domain corners and deterministic interior samples.
+## Try it
 
-## Run it
-
-Python 3.10+ on macOS or Linux. The offline modes use only the standard library.
+Run with Python 3.10+ on macOS or Linux. The benchmark runner uses the standard library.
 
 ```sh
-python -m harnesslab run --backend symbolic --run-dir runs/symbolic
-python -m harnesslab inspect --run-dir runs/symbolic --method trace
-python -m harnesslab trace --run-dir runs/symbolic TRACE_ID
+python -m harnesslab run --backend symbolic --suite streams --adaptive \
+  --call-cap 5 --run-dir runs/events-symbolic
 python -m unittest discover -s tests -v
 ```
 
-Use an evidence ID printed by `inspect` in place of `TRACE_ID`. The bundled [experiment report](results/symbolic/report.json) and journal under `results/symbolic/` can also be inspected directly.
+The event-stream suite has 6 development, 4 validation, and 10 holdout tasks. The holdout covers five families absent from development and validation, including replay deduplication, side routing, and snapshot recovery. Each submission is a bounded AST expression computing the next state for one event. Independent Python oracles score the complete sequence on private streams. For example, two implementations can end at zero after a reset even if one double-counted an earlier replay. The scorer checks both intermediate states.
 
-- **Symbolic** runs a CPU-only solver that enumerates AST mutations and ranks them against public observations. Its trace-aware proposer follows rules based on repeated failures and available context. Both receive the task or search payload through the same interface used by the model backend. The solver receives no reference expressions or private test cases.
-- **Endpoint** uses an OpenAI-compatible Chat Completions endpoint for both the task solver and policy proposer. The solver model stays fixed within a run. The proposer can use the same or a different model.
-- **Fixture** uses scripted replies and authored answers to exercise orchestration. Reports mark these results as synthetic.
+## Results
 
-For a small live integration run, point to a compatible local server or provide `HARNESSLAB_API_KEY` in your shell for a hosted server. Set `SOLVER_MODEL` to a versioned model identifier recognized by the endpoint.
+### Live Qwen policy search
+
+Qwen2.5-Coder 1.5B proposed policy changes while the symbolic repair solver stayed fixed. Two search seeds, two candidates per arm and seed, and two test repeats produced 40 paired holdout trials per arm. The runtime allowed five solver/planner calls per rollout.
+
+| Search arm | Holdout solved | Solver/planner calls | Proposer tokens |
+|---|---:|---:|---:|
+| Fixed policy | 9/40 (22.5%) | 148 | 0 |
+| Random search | 9/40 (22.5%) | 148 | 0 |
+| Scores only | 9/40 (22.5%) | 148 | 2,347 |
+| Traces, global-policy search | 9/40 (22.5%) | 148 | 9,393 |
+| Traces, adaptive-policy search | **16/40 (40.0%)** | **142** | 9,393 |
+
+Trace-guided search gained 17.5 percentage points over random search, with a descriptive family-cluster bootstrap interval of [2.5, 35.0] percentage points across five families. All four controls selected the same fixed policy. The gain came from one search seed, which selected earlier global replanning. Both winning policies left the state-dependent rule off, so the run provides evidence for trace-guided policy search and leaves the value of state adaptation open. Retaining raw trace detail cost about four times as many proposer tokens as scores-only search.
+
+The structured catalog yielded 12 valid choices in 12 model requests. A separate, exploratory [free-form pilot](results/pilots/qwen-1.5b-freeform-proposals.json) accepted 0 of 7 policy replies and stopped before holdout. The [live report](results/events-llm-proposer/report.json) and journal include the actual model choices, assigned budgets, and paired outcomes.
+
+![Qwen proposer search cost and held-out solve rate by solver budget](results/events-llm-proposer/budget_curve.png)
+
+### Offline symbolic comparison
+
+The following event-stream run used the symbolic solver and rule-based proposer, three search seeds, and two holdout repeats per seed. Each search arm evaluated four candidates per seed under the same five-call rollout cap.
+
+| Policy | Held-out trials solved | Solver and planner calls |
+|---|---:|---:|
+| Fixed policy | 12/60 (20.0%) | 222 |
+| Trace-guided global policy | 12/60 (20.0%) | 222 |
+| Trace-guided adaptive policy | 14/60 (23.3%) | 229 |
+| Scores-only adaptive search | 15/60 (25.0%) | 229 |
+| Random adaptive search | **25/60 (41.7%)** | 210 |
+
+The adaptive trace arm was 18.3 percentage points below random search. The descriptive family-cluster bootstrap interval for that difference was [−38.3, 0.0] percentage points across five families. The earlier [scalar benchmark](results/symbolic/report.json) was a separate symbolic experiment. It found a 10.8-point gain over random search on 120 trials. That gain did not carry over to the new holdout.
+
+![Event-stream solve rates at the same number of solver or planner calls](results/events-symbolic/budget_curve.png)
+
+### Follow a promoted proposal
 
 ```sh
-python -m harnesslab run --backend endpoint \
-  --base-url http://127.0.0.1:8000/v1 --solver "$SOLVER_MODEL" \
-  --run-dir runs/endpoint-smoke --budget 1 --seeds 17 --test-trials 1
+python -m harnesslab inspect --run-dir results/events-llm-proposer --method trace
+python -m harnesslab trace --run-dir results/events-llm-proposer 0374c9f52ba2216a
 ```
 
-Use a fresh directory and the default budget, three search seeds, and two test trials for a run comparable to the bundled study. The endpoint must accept `max_completion_tokens` and return text in `choices[0].message.content`. The solver and proposer expect JSON objects. Use `--seed-requests` if the endpoint supports the optional seed field. Omitted token usage stays unknown. Hosted runs issue multiple requests per rollout.
+In round `17/trace/2`, Qwen cited a capped-inventory trace that went from one passing public assertion to zero after four edits. It selected `replan_after=1`, down from 2. The change went from three to six development tasks solved while reducing solver/planner calls from 20 to 18. It survived validation and solved 7 more of the 20 paired held-out trials for that search seed. The other seed retained the baseline.
 
-## How the experiment works
+### Local LLM development pilots
 
-1. **Evaluate the fixed starting policy.** The inner loop makes bounded edits, tests them against public examples, and may ask for a separate plan if failure signatures repeat. The policy controls replanning, edit budget, test feedback format, and history length. The four fields define 54 configurations.
-2. **Run three independent searches.** The trace and scores arms use the same proposer interface. Only the trace arm receives example trajectories. The random arm samples policy edits around its incumbent. Every arm evaluates four distinct candidates per seed by default. Invalid or duplicate proposals consume a proposer call and use a logged random fallback so they still fill the same evaluation slot.
-3. **Promote on development data, select on validation data.** Compare policies by tasks solved, breaking ties with fewer solver/planner calls. The baseline and the two highest-ranked development candidates advance to validation per arm and seed. The selected policy for each arm and seed is committed together before any test rollout starts.
-4. **Compare on paired holdout trials.** Evaluate each frozen policy on the same task and trial seeds. Compute paired pass-rate differences and bootstrap by task, keeping repeated trials together. Report solver/planner calls, usage when available, and proposal costs separately. Identical policies can share validation and holdout evaluations. The report distinguishes per-arm figures from unique executions.
+Qwen2.5-Coder 0.5B solved 0 of 6 development streams and Qwen2.5-Coder 1.5B solved 1 of 6. These were separate probes with different prompt and request settings. They establish a working model path and low baseline solve rates in this setup. Neither solver was used to make a held-out claim. The [0.5B report](results/pilots/qwen-0.5b-events-dev.json) and [1.5B report](results/pilots/qwen-1.5b-events-dev.json) include request budgets and observed tokens.
 
-The checked-in suite has **12 development, 8 validation, and 20 test tasks**. The splits contain new task instances within recurring families. They measure transfer to new kernels in this benchmark. The reference expressions live alongside the harness for reproducibility. They are hidden from model payloads. Model submissions are parsed and interpreted by an allowlisted AST evaluator with bounds on expression length, node count, and integer magnitude. There is no shell tool.
+## Run with an LLM
 
-## Offline results
+Point the runner to a compatible Chat Completions endpoint. For a hosted server or an authenticated local server, set `HARNESSLAB_API_KEY` outside the repository. Use a versioned model ID recognized by the endpoint.
 
-Four candidate evaluations per arm and search seed. Three seeds and two trial repeats give 120 held-out trials per arm across 20 task clusters.
+```sh
+# Development-only pilot
+python -m harnesslab run --backend endpoint --suite streams --adaptive --pilot \
+  --seeds 17 --base-url http://127.0.0.1:8000/v1 --solver "$SOLVER_MODEL" \
+  --json-mode --seed-requests --max-completion-tokens 100 --call-cap 4 \
+  --token-ceiling 3500 --run-dir runs/model-dev
 
-| Policy | Held-out trials solved | Solver and planner calls | Calls per solve |
-|---|---:|---:|---:|
-| Fixed baseline | 59/120 (49.2%) | 326 | 5.53 |
-| Scores-only search | 63/120 (52.5%) | 331 | 5.25 |
-| Random search | 72/120 (60.0%) | 362 | 5.03 |
-| Trace-informed search | 85/120 (70.8%) | 376 | 4.42 |
+# LLM proposer evaluation with the symbolic solver held fixed
+python -m harnesslab run --backend hybrid --suite streams --adaptive --budget 2 \
+  --seeds 17 31 --base-url http://127.0.0.1:8000/v1 --proposer "$PROPOSER_MODEL" \
+  --proposal-catalog --json-mode --seed-requests --max-completion-tokens 128 \
+  --call-cap 5 --run-dir runs/model-proposer
+```
 
-Trace-informed search was **+21.7 percentage points** versus the fixed policy, **+18.3** versus scores-only, and **+10.8** versus random. The task-cluster bootstrap interval versus random was **[+3.3, +19.2] percentage points**. The interval is descriptive and conditional on this benchmark and the selected policies. The trace policy used more calls in total and fewer per solved task. Solver call count measures interactions. It does not capture the additional CPU work of expanded AST search during replanning.
+The optional proposal catalog exposes the same bounded set of policy edits to each arm at an identical search state. It uses a structured-output schema enumerating admissible candidate and evidence IDs. The selected ID is resolved to the saved policy diff and journal trace. This is useful with small local models that confuse editing an agent's attempted answer with changing the agent's policy.
 
-For seed 17, the first trace-driven promotion moved replanning from the second consecutive matching failure to the first. The next promotion exposed passing as well as failing public assertions. The second change preserved development pass count while using fewer calls. The run journal holds the exact evidence for both changes. The results above measure **the symbolic solver and rule-based proposer**. The hosted-model integration is covered by HTTP contract tests and has no measured LLM benchmark result attached.
+To reproduce the local endpoint, serve the [Qwen2.5-Coder 1.5B Q4_K_M GGUF](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/blob/main/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf) with [llama.cpp build b13002](https://github.com/ggml-org/llama.cpp/releases/tag/b13002). The measured run used CPU inference with three server slots and requested generation seeds. The model file SHA-256 was `cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046`.
 
-## Run artifacts
+For a full LLM solver study, use the first command with a new run directory, omit `--pilot` and set the desired search seeds and candidate budget. Add `--seed-requests` on endpoints that support seeded sampling. `--json-mode` requests a JSON object. The model still has to meet the typed reply contract. `--token-ceiling` requires provider token usage and discards the first reply that would go over the cap. That reply can still be billed. `--call-cap` is enforced before issuing requests. Proposer tokens are tracked separately because the proposer runs only during search.
 
-A run directory contains a SQLite journal and a JSON report. The journal stores a manifest with hashes of the harness source and benchmark, proposal lineage, rollout traces, and frozen policy selections. Run the exact command again after an interruption to reuse completed rollouts. A partially completed rollout can be repeated. The OS lock ensures one coordinator owns each run directory. The report includes provider model identifiers and fingerprints when returned.
+## Experiment design
 
-To add tasks, define a bounded input domain, a faulty starter expression, an independently checked reference, and public counterexamples in `harnesslab/tasks.py`. Use a new experiment directory when the code, corpus, or experiment settings change.
+- **Common comparisons.** The trace and scores arms use the same proposer and policy space. Only the trace arm receives compact examples of failed executions. Random search draws edits from the same local neighborhood. A separate trace-guided global arm disables the state-dependent field to measure its added value. A strong fixed policy uses full feedback and four allowed edits.
+- **Conditional control.** The optimizer can change retry count, context history, and exact-match replanning, or allow the rollout to expand feedback, replan, or stop after two failed edits without improved public score. The planner is skipped when the remaining call budget cannot cover a subsequent edit.
+- **Frozen and paired evaluation.** Development scores govern promotion. Validation selects among the baseline and two best development candidates. The journal records the chosen policies before any test run. Holdout comparisons share task and trial seeds. Confidence intervals resample tasks or task families while retaining their repeats.
+- **Cost accounting.** The chart counts successful completions that fit a common budget on the recorded trajectories. Running a policy from scratch at a different cap can change its decisions. Calls in symbolic mode count solver and planner interactions. Expanded AST search can use more CPU per call. The report includes unique executed rollouts and per-arm counterfactual costs for shared evaluations.
+
+Each run directory holds a SQLite journal and JSON report. The journal records source and corpus hashes, model identifiers, policy lineage, and execution traces. Rerun the same command after interruption to reuse completed rollouts. Use a new directory when changing source, data, or model settings.
+
+To regenerate the figure with Matplotlib:
+
+```sh
+python scripts/plot_benchmark.py results/events-symbolic/report.json budget_curve.png
+```
 
 ## Research references
 
 - [Meta-Harness — trace-informed search over harness code](https://arxiv.org/abs/2603.28052)
 - [GEPA — reflective optimization with execution trajectories](https://arxiv.org/abs/2507.19457)
+- [Adaptive-GEPA — adapting the harness to heterogeneous requests](https://arxiv.org/abs/2609.38762)
